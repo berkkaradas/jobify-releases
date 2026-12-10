@@ -198,6 +198,21 @@
 "source": "seed-de"
 },
 {
+"company": "Skyscanner",
+"url": "https://www.skyscanner.net/jobs/",
+"size": "large",
+"countries": [
+"GB"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "its job pages have no list a program may read",
+"why": "Edinburgh and London: Senior Software Engineer, Distributed Systems roles ask for strong Java (job ads found by a web search on 10 Dec 2026, some of them older; backend squads on Java and gRPC); English ads",
+"source": "seed-gb"
+},
+{
 "company": "Picnic",
 "url": "https://jobs.picnic.app/en",
 "size": "mid",
