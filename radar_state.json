@@ -1,5 +1,85 @@
 {
 "boards": {
+"12build.recruitee.com": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"1komma5grad.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"3pc.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"42watt.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"60secondstonapoli.recruitee.com": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"7learnings.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"8advisory.recruitee.com": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aampere.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"abl.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"academia-holding-gmbh.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "accelya.wd103.myworkdayjobs.com/Careers": {
 "bad": 0,
 "empty": 0,
@@ -8,7 +88,199 @@
 "since": "2026-12-10",
 "state": "BLOCKED"
 },
+"achtung.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"acura-hq.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"adac-pincamp.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"adeor.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"adn.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"adsquare.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"adventas.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aequita-management-se.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aer-group.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aeyde.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"afc-gruppe.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"afilio.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aga.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aiya-europe.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aktion-mensch.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aktiv-schuh-handelsgesellschaft-mbh.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"albert-schweitzer-stiftung.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"alphapet-ventures.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"alteos.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"amada.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "amadeus.wd502.myworkdayjobs.com/jobs": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "BLOCKED"
+},
+"ambelin-gmbh.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"ambrosys.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"amnesty-international-deutschland.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"anhalt.jobs.personio.de": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -17,6 +289,22 @@
 "state": "OK"
 },
 "antavo.bamboohr.com/careers": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"anybill.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"aok-connect.jobs.personio.de": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -234,11 +522,11 @@
 },
 "apply.workable.com/acoustofab": {
 "bad": 0,
-"empty": 0,
+"empty": 1,
 "gone": 0,
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
-"state": "OK"
+"state": "EMPTY"
 },
 "apply.workable.com/acquisition-reps": {
 "bad": 0,
@@ -546,7 +834,7 @@
 },
 "apply.workable.com/all-about-therapy": {
 "bad": 0,
-"empty": 2,
+"empty": 3,
 "gone": 0,
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
@@ -722,7 +1010,7 @@
 },
 "apply.workable.com/americans-for-financial-reform-education-fund-afref-1": {
 "bad": 0,
-"empty": 2,
+"empty": 3,
 "gone": 0,
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
@@ -1138,7 +1426,7 @@
 },
 "apply.workable.com/atria-health": {
 "bad": 0,
-"empty": 2,
+"empty": 3,
 "gone": 0,
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
@@ -1472,6 +1760,94 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"aracom.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"arktis-gmbh.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"armedangels.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"armira-beteiligungen-gmbh-co-kg.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"arqis.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"artnight-gmbh.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"artus-interactive-gmbh.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"arverio.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"asb-berlin.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"asz.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"atd-gmbh.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "attendi.recruitee.com": {
 "bad": 0,
 "empty": 0,
@@ -1505,6 +1881,14 @@
 "state": "OK"
 },
 "careers.astratech.ae": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"careers.bol.com": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -3064,6 +3448,14 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/celonis": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/censys": {
 "bad": 0,
 "empty": 0,
@@ -3432,6 +3824,14 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/databricks": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/discord": {
 "bad": 0,
 "empty": 0,
@@ -3464,6 +3864,46 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/flix": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gelbergroup": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gemini": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/genedx": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/generalmatter": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/generalproximity": {
 "bad": 0,
 "empty": 0,
@@ -3472,7 +3912,55 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/geniussports": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/geotab": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/getbuilt": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/getwhys": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/ginkgobioworks": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gitai": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gitlab": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -3496,7 +3984,263 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/givewell": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/glance": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gleanwork": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/globalizationpartners": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/globalwebindex": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/glossier": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/glydways": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/goatgroup": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/godaddy": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gongio": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/goodbysilversteinpartners": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/goodfire": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/googlefiber": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/goop": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gostudent": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gradial": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/grafanalabs": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/grahamcapitalmanagement": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/graphcore": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gravitonresearchcapital": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/greenbrookmedical": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/greenthumbindustries": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/greynoiseintelligence": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/groma": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/groupon": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/grover": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gruns": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/gsrmarkets": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/guidelighthealth": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/guidepoint": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/guidepointsecurity": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/guidepostmontessori": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/guidewheel": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -3520,7 +4264,39 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/gyde": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/hackerrank": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/halcyon": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/harnessinc": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/harrys": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -3544,6 +4320,14 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/imc": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/instacart": {
 "bad": 0,
 "empty": 0,
@@ -3553,6 +4337,22 @@
 "state": "OK"
 },
 "greenhouse.io/instawork": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/intercom": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/joinaffect": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -3672,7 +4472,23 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/n26": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/nabis": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/nebius": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -3872,7 +4688,31 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"greenhouse.io/solarisbank": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/staffbase": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "greenhouse.io/stripe": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/sumup": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -3921,6 +4761,14 @@
 "state": "OK"
 },
 "greenhouse.io/tinfoil": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"greenhouse.io/traderepublicbank": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -4834,7 +5682,7 @@
 },
 "jobs.ashbyhq.com/astroscale-us": {
 "bad": 0,
-"empty": 2,
+"empty": 3,
 "gone": 0,
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
@@ -6370,7 +7218,7 @@
 },
 "jobs.ashbyhq.com/dandelionhealth": {
 "bad": 0,
-"empty": 1,
+"empty": 2,
 "gone": 0,
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
@@ -6482,7 +7330,7 @@
 },
 "jobs.ashbyhq.com/deepnote": {
 "bad": 0,
-"empty": 1,
+"empty": 2,
 "gone": 0,
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
@@ -7585,6 +8433,14 @@
 "state": "OK"
 },
 "jobs.ashbyhq.com/getpinpoint": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"jobs.ashbyhq.com/getyourguide": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -8823,14 +9679,6 @@
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
 "state": "OK"
-},
-"jobs.ashbyhq.com/lendable": {
-"bad": 0,
-"empty": 0,
-"gone": 1,
-"last_ok": "",
-"since": "2026-12-10",
-"state": "GONE"
 },
 "jobs.ashbyhq.com/leovegasgroup": {
 "bad": 0,
@@ -13384,6 +14232,14 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"jobs.lever.co/culdesac": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "jobs.lever.co/curai": {
 "bad": 0,
 "empty": 0,
@@ -13489,6 +14345,14 @@
 "state": "OK"
 },
 "jobs.lever.co/mashgin": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"jobs.lever.co/mendix": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -13624,6 +14488,14 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"mobimeo.jobs.personio.de": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "ottonova.jobs.personio.de": {
 "bad": 0,
 "empty": 0,
@@ -13656,7 +14528,335 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"smartrecruiters.com/10xvaluepartnersgmbh": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/aboutyougmbh": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/abpfoodgroupandaffiliates": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/accionlabs": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/aceliafrica": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/advantagegroup3": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/advens": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/afry": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/ahrcnyc1": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/altisource": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/americanironandmetal": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/angloamericandebeersgroup": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/asburycommunities": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/aspenskiingcompany": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/atparchitekteningenieure": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/augsburguniversity-minneapolismn": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/austroholding": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/avancogmbh": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/avanttlogisticsllc": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/averna1": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/averydennison": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/awpsafety": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/ayming": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/babblecloud": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/baywaag": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/bebettershop": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/bermanautogroup": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/besix": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/betsol": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/bew": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/bommaritoperformancesystems": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "smartrecruiters.com/boschgroup": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/bosssearchgroup": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/boydgaming": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/brightspeed": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/broadpointfederalinc": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/businesslogisticssolutionsllc": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/cahoot": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/californiaclosets": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/californiaiso": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/captechconsulting": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
+"smartrecruiters.com/catalogicsoftware": {
 "bad": 0,
 "empty": 0,
 "gone": 0,
@@ -13680,6 +14880,14 @@
 "since": "2026-12-10",
 "state": "OK"
 },
+"smartrecruiters.com/scalablegmbh": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
+},
 "tether.recruitee.com": {
 "bad": 0,
 "empty": 0,
@@ -13695,10 +14903,18 @@
 "last_ok": "2026-12-10",
 "since": "2026-12-10",
 "state": "OK"
+},
+"werkenbijabnamro.nl": {
+"bad": 0,
+"empty": 0,
+"gone": 0,
+"last_ok": "2026-12-10",
+"since": "2026-12-10",
+"state": "OK"
 }
 },
 "crawl_page": {
-"ashby": 0,
+"ashby": 1,
 "greenhouse": 4,
 "lever": 1,
 "personio": 1,
@@ -13713,41 +14929,51 @@
 "java": 7
 },
 "DE": {
-"hiring": 270,
-"java": 27
+"hiring": 282,
+"java": 37
 },
 "GB": {
-"hiring": 496,
-"java": 52
+"hiring": 502,
+"java": 55
 },
 "NL": {
-"hiring": 99,
-"java": 11
+"hiring": 106,
+"java": 15
 },
 "US": {
-"hiring": 1650,
-"java": 235
+"hiring": 1655,
+"java": 236
 },
 "date": "2026-12-10",
 "new": {
-"AE": 4,
-"DE": 69,
-"GB": 28,
-"NL": 11,
-"US": 76
+"AE": 2,
+"DE": 13,
+"GB": 11,
+"NL": 9,
+"US": 10
 }
 }
 ],
+"ind_read": "2026-12-10",
 "left": {
 "greenhouse.io/abnormalsecurity": {
 "company": "Abnormal",
 "date": "2026-12-10",
+"kind": "gone",
 "reason": "gone (Gone) in 2 checks, and no new address found",
 "url": "https://boards.greenhouse.io/abnormalsecurity"
+},
+"jobs.ashbyhq.com/lendable": {
+"company": "Lendable",
+"date": "2026-12-10",
+"kind": "gone",
+"reason": "gone (Gone) in 2 checks, and no new address found",
+"url": "https://jobs.ashbyhq.com/lendable"
 },
 "jobs.ashbyhq.com/ryvn": {
 "company": "Ryvn",
 "date": "2026-12-10",
+"kind": "gone",
 "reason": "gone (Gone) in 2 checks, and no new address found",
 "url": "https://jobs.ashbyhq.com/ryvn"
 }
@@ -14122,38 +15348,91 @@
 "getro:jobs.global.vc/companies/immensa-2": "2026-12-10",
 "getro:jobs.global.vc/companies/kitopi": "2026-12-10",
 "getro:jobs.global.vc/companies/klasha-2": "2026-12-10",
+"getro:jobs.global.vc/companies/locad-2": "2026-12-10",
+"getro:jobs.global.vc/companies/mamo": "2026-12-10",
+"getro:jobs.global.vc/companies/metaschool": "2026-12-10",
+"getro:jobs.global.vc/companies/metro-africa-xpress-2": "2026-12-10",
+"getro:jobs.global.vc/companies/moniepoint": "2026-12-10",
+"getro:jobs.global.vc/companies/neol-2-10840890-a9f4-4e36-8db6-25b72a4b13f4": "2026-12-10",
+"getro:jobs.global.vc/companies/paymob": "2026-12-10",
+"getro:jobs.global.vc/companies/proximie": "2026-12-10",
+"getro:jobs.global.vc/companies/remedial-health-2": "2026-12-10",
+"getro:jobs.global.vc/companies/seafood-souq": "2026-12-10",
+"getro:jobs.global.vc/companies/spidersilk-2": "2026-12-10",
+"getro:jobs.global.vc/companies/subsbase": "2026-12-10",
+"getro:jobs.global.vc/companies/supy-2": "2026-12-10",
+"getro:jobs.global.vc/companies/sympl-2": "2026-12-10",
+"getro:jobs.global.vc/companies/tabby": "2026-12-10",
+"getro:jobs.global.vc/companies/thndr": "2026-12-10",
+"getro:jobs.global.vc/companies/umrahme": "2026-12-10",
+"getro:jobs.global.vc/companies/valeo-2-9081eddb-baaf-47b8-92a9-31716a248a69": "2026-12-10",
+"getro:jobs.global.vc/companies/viebeg": "2026-12-10",
+"getro:jobs.global.vc/companies/vivoo": "2026-12-10",
+"getro:jobs.hub71.com/companies/44-01": "2026-12-10",
+"getro:jobs.hub71.com/companies/abhi-fintech": "2026-12-10",
 "getro:jobs.hub71.com/companies/add-value-machine-2": "2026-12-10",
+"getro:jobs.hub71.com/companies/algooru": "2026-12-10",
+"getro:jobs.hub71.com/companies/alliance-care-technologies": "2026-12-10",
+"getro:jobs.hub71.com/companies/amwal": "2026-12-10",
+"getro:jobs.hub71.com/companies/anecdote-2": "2026-12-10",
+"getro:jobs.hub71.com/companies/aqua-development": "2026-12-10",
+"getro:jobs.hub71.com/companies/aquaai-corporation-2": "2026-12-10",
+"getro:jobs.hub71.com/companies/arabee-2": "2026-12-10",
 "getro:jobs.hub71.com/companies/atmocooling": "2026-12-10",
 "getro:jobs.hub71.com/companies/autone": "2026-12-10",
+"getro:jobs.hub71.com/companies/basetwo-2": "2026-12-10",
 "getro:jobs.hub71.com/companies/blusink-2": "2026-12-10",
 "getro:jobs.hub71.com/companies/capcade-2": "2026-12-10",
+"getro:jobs.hub71.com/companies/easeflow": "2026-12-10",
+"getro:jobs.hub71.com/companies/electrogenos-2": "2026-12-10",
+"getro:jobs.hub71.com/companies/enrichly-2-077e1c73-499a-4b58-a03d-a531bc6b1de3": "2026-12-10",
 "getro:jobs.hub71.com/companies/epibone": "2026-12-10",
 "getro:jobs.hub71.com/companies/evoost-ai": "2026-12-10",
+"getro:jobs.hub71.com/companies/gateway-fm": "2026-12-10",
+"getro:jobs.hub71.com/companies/giga-energy-2": "2026-12-10",
+"getro:jobs.hub71.com/companies/greengage-2": "2026-12-10",
 "getro:jobs.hub71.com/companies/mamotest": "2026-12-10",
+"getro:jobs.hub71.com/companies/orbillion-bio": "2026-12-10",
+"getro:jobs.hub71.com/companies/partanna-2": "2026-12-10",
+"getro:jobs.hub71.com/companies/plenesys": "2026-12-10",
 "getro:jobs.hub71.com/companies/qode-2": "2026-12-10",
 "getro:jobs.hub71.com/companies/spontivly": "2026-12-10",
+"getro:jobs.hub71.com/companies/stables-2-017e226f-d7c5-4913-954d-5316bb7e4912": "2026-12-10",
 "getro:jobs.hub71.com/companies/vault-3-e87d75da-421b-4aae-a9f1-c65dc82333e9": "2026-12-10",
+"getro:jobs.hub71.com/companies/wuilt": "2026-12-10",
+"getro:jobs.mevp.com/companies/abwab-ai-2": "2026-12-10",
 "getro:jobs.mevp.com/companies/anghami": "2026-12-10",
+"getro:jobs.mevp.com/companies/designhubz": "2026-12-10",
 "getro:jobs.mevp.com/companies/eat-app": "2026-12-10",
 "getro:jobs.mevp.com/companies/elementn-2": "2026-12-10",
 "getro:jobs.mevp.com/companies/fadel": "2026-12-10",
+"getro:jobs.mevp.com/companies/flapkap-2": "2026-12-10",
 "getro:jobs.mevp.com/companies/fresha-2-7185fa30-f614-4073-b489-926ba3f373bc": "2026-12-10",
 "getro:jobs.mevp.com/companies/hala-2-01efc579-01fe-4d53-a478-8339c2d5c8d3": "2026-12-10",
 "getro:jobs.mevp.com/companies/halan-2": "2026-12-10",
+"getro:jobs.mevp.com/companies/kamelpay": "2026-12-10",
+"getro:jobs.mevp.com/companies/keyper-2": "2026-12-10",
 "getro:jobs.mevp.com/companies/lyve-global": "2026-12-10",
 "getro:jobs.mevp.com/companies/magnitt-2": "2026-12-10",
 "getro:jobs.mevp.com/companies/mamo": "2026-12-10",
+"getro:jobs.mevp.com/companies/mealplanet-2": "2026-12-10",
 "getro:jobs.mevp.com/companies/middle-east-venture-partners-mevp": "2026-12-10",
 "getro:jobs.mevp.com/companies/moneyfellows": "2026-12-10",
 "getro:jobs.mevp.com/companies/nana-2": "2026-12-10",
 "getro:jobs.mevp.com/companies/oto-global": "2026-12-10",
+"getro:jobs.mevp.com/companies/safqah-capital-company": "2026-12-10",
 "getro:jobs.mevp.com/companies/sarwa-2": "2026-12-10",
+"getro:jobs.mevp.com/companies/sifiapp": "2026-12-10",
+"getro:jobs.mevp.com/companies/stake-2-8c90c700-0096-4021-a3b2-19d8742a6fa3": "2026-12-10",
 "getro:jobs.mevp.com/companies/the-luxury-closet": "2026-12-10",
 "getro:jobs.mevp.com/companies/toters": "2026-12-10",
+"getro:jobs.mevp.com/companies/trukker-2": "2026-12-10",
 "getro:jobs.mevp.com/companies/vertofx": "2026-12-10",
 "getro:jobs.mevp.com/companies/volt-lines": "2026-12-10",
 "getro:jobs.mevp.com/companies/wego": "2026-12-10",
 "getro:jobs.mevp.com/companies/xare": "2026-12-10",
+"getro:jobs.mevp.com/companies/zest-technologies": "2026-12-10",
+"getro:jobs.mevp.com/companies/ziina": "2026-12-10",
 "greenhouse.io/beautifulai": "2026-12-03",
 "greenhouse.io/blackcanyonconsulting": "2026-12-03",
 "greenhouse.io/bridgeway": "2026-12-03",
@@ -14475,6 +15754,67 @@
 "jobs.ashbyhq.com/wormholelabs": "2026-12-04",
 "jobs.ashbyhq.com/yubo": "2026-12-04",
 "jobs.lever.co/shieldai": "2026-12-03",
+"portfolio:endeit:aethon.nl": "2026-12-10",
+"portfolio:endeit:deftpower.com": "2026-12-10",
+"portfolio:endeit:eirforsakring.com": "2026-12-10",
+"portfolio:endeit:finst.com": "2026-12-10",
+"portfolio:endeit:generalintuition.com": "2026-12-10",
+"portfolio:endeit:grapehealth.ch": "2026-12-10",
+"portfolio:endeit:infraspeak.com": "2026-12-10",
+"portfolio:endeit:klarahr.com": "2026-12-10",
+"portfolio:endeit:noah.com": "2026-12-10",
+"portfolio:endeit:nomupay.com": "2026-12-10",
+"portfolio:endeit:rabot.energy": "2026-12-10",
+"portfolio:endeit:treefera.com": "2026-12-10",
+"portfolio:munich:aequifin": "2026-12-10",
+"portfolio:munich:devoria": "2026-12-10",
+"portfolio:munich:elvio-robotics": "2026-12-10",
+"portfolio:munich:enigmals": "2026-12-10",
+"portfolio:munich:fwb": "2026-12-10",
+"portfolio:munich:gridmetry": "2026-12-10",
+"portfolio:munich:hacoy": "2026-12-10",
+"portfolio:munich:immobilienreise": "2026-12-10",
+"portfolio:munich:mercura": "2026-12-10",
+"portfolio:munich:pflegeauswahl-de": "2026-12-10",
+"portfolio:munich:reach-os": "2026-12-10",
+"portfolio:munich:remediate-ai": "2026-12-10",
+"portfolio:munich:umdo": "2026-12-10",
+"portfolio:newion:altalogy.com": "2026-12-10",
+"portfolio:newion:birdsview.com": "2026-12-10",
+"portfolio:newion:keylane.com": "2026-12-10",
+"portfolio:newion:lightbringer.com": "2026-12-10",
+"portfolio:newion:mirror42.com": "2026-12-10",
+"portfolio:newion:njiapay.com": "2026-12-10",
+"portfolio:newion:nopan.com": "2026-12-10",
+"portfolio:newion:oxxio.nl": "2026-12-10",
+"portfolio:newion:propulsion.nl": "2026-12-10",
+"portfolio:newion:servoy.com": "2026-12-10",
+"portfolio:newion:turnup.world": "2026-12-10",
+"portfolio:newion:xvrsim.com": "2026-12-10",
+"portfolio:pointnine:15five.com": "2026-12-10",
+"portfolio:pointnine:aardaia.com": "2026-12-10",
+"portfolio:pointnine:aletiq.com": "2026-12-10",
+"portfolio:pointnine:algolia.com": "2026-12-10",
+"portfolio:pointnine:amenitiz.io": "2026-12-10",
+"portfolio:pointnine:ammp.io": "2026-12-10",
+"portfolio:pointnine:ampere.cloud": "2026-12-10",
+"portfolio:pointnine:anthropic.com": "2026-12-10",
+"portfolio:pointnine:asgoodasnew.com": "2026-12-10",
+"portfolio:pointnine:async.com": "2026-12-10",
+"portfolio:pointnine:athenian.com": "2026-12-10",
+"portfolio:pointnine:attio.com": "2026-12-10",
+"portfolio:projecta:11x.ai": "2026-12-10",
+"portfolio:projecta:42matters.com": "2026-12-10",
+"portfolio:projecta:alvin.ai": "2026-12-10",
+"portfolio:projecta:amanngirrbach.com": "2026-12-10",
+"portfolio:projecta:amboss.com": "2026-12-10",
+"portfolio:projecta:andercore.com": "2026-12-10",
+"portfolio:projecta:anyline.com": "2026-12-10",
+"portfolio:projecta:arx-robotics.com": "2026-12-10",
+"portfolio:projecta:atmen.co": "2026-12-10",
+"portfolio:projecta:avoltra.io": "2026-12-10",
+"portfolio:projecta:azowo.com": "2026-12-10",
+"portfolio:projecta:tryarchitect.com": "2026-12-10",
 "smartrecruiters.com/1839labs": "2026-12-10",
 "smartrecruiters.com/1pertinentinc": "2026-12-10",
 "smartrecruiters.com/a2design": "2026-12-10",
@@ -15247,6 +16587,7 @@
 "yc2:runa": "2026-12-10",
 "yc2:runtime": "2026-12-10",
 "yc2:runtime-si": "2026-12-10",
+"yc2:ryvn": "2026-12-10",
 "yc2:safebeat": "2026-12-10",
 "yc2:safebutler": "2026-12-10",
 "yc2:safepay": "2026-12-03",
@@ -16466,131 +17807,188 @@
 "yc:zudo": "2026-12-03",
 "yc:zymbly": "2026-12-03"
 },
-"needs_recipe": {},
+"needs_recipe": {
+"careers.proximie.com": "teamtailor",
+"careers.supy.io": "teamtailor"
+},
 "report": {
 "by_confidence": {
-"": 3,
-"high": 133,
-"medium": 1788
+"": 2,
+"high": 154,
+"medium": 1786
 },
 "by_platform": {
-"ashby": 1173,
+"ashby": 1175,
 "bamboohr": 1,
 "candid": 1,
-"greenhouse": 411,
+"greenhouse": 422,
 "json_feed": 1,
-"lever": 36,
+"lever": 37,
 "oracle_hcm": 3,
 "page_list": 1,
-"personio": 45,
+"personio": 46,
 "recruitee": 6,
-"sitemap_jsonld": 12,
-"smartrecruiters": 44,
+"sitemap_jsonld": 14,
+"smartrecruiters": 45,
 "taleo": 1,
 "teamtailor": 5,
 "workable": 181,
 "workday": 3
 },
 "by_source": {
-"crawl": 1398,
+"crawl": 1393,
+"getro-globalventures": 1,
 "hn": 82,
+"portfolio-pointnine": 2,
+"portfolio-projecta": 1,
 "seed": 41,
 "seed-ae": 11,
+"seed-de": 13,
+"seed-nl": 6,
 "yc": 392
 },
 "coverage": {
 "AE": {
 "hiring": 62,
-"it": 72,
+"it": 74,
 "java": 7,
-"listed": 82,
+"listed": 84,
 "startup": 13
 },
 "DE": {
-"hiring": 270,
-"it": 199,
-"java": 27,
-"listed": 291,
-"startup": 51
+"hiring": 282,
+"it": 211,
+"java": 37,
+"listed": 304,
+"startup": 54
 },
 "GB": {
-"hiring": 496,
-"it": 406,
-"java": 52,
-"listed": 529,
-"startup": 140
+"hiring": 502,
+"it": 415,
+"java": 55,
+"listed": 538,
+"startup": 142
 },
 "NL": {
-"hiring": 99,
-"it": 101,
-"java": 11,
-"listed": 120,
-"startup": 24
+"hiring": 106,
+"it": 110,
+"java": 15,
+"listed": 129,
+"startup": 25
 },
 "US": {
-"hiring": 1650,
-"it": 1088,
-"java": 235,
-"listed": 1676,
-"startup": 621
+"hiring": 1655,
+"it": 1096,
+"java": 236,
+"listed": 1685,
+"startup": 623
+}
+},
+"crawl": {
+"ashby": {
+"added": 0,
+"looked": 0,
+"page": 0,
+"slugs": 294,
+"state": "page done"
+},
+"greenhouse": {
+"added": 0,
+"looked": 0,
+"page": 4,
+"slugs": 0,
+"state": "index error"
+},
+"greenhouse-new": {
+"added": 0,
+"looked": 0,
+"page": 0,
+"slugs": 0,
+"state": "index error"
 }
 },
 "date": "2026-12-10",
 "errors": {
-"BotChallenge": 3,
-"GetroFailed": 1,
-"Gone": 3
+"BotChallenge": 4,
+"Gone": 1,
+"IndexUnreachable": 2
 },
 "getro": {
-"already known": 1,
-"no IT opening in our countries": 5,
-"no board found": 46
+"added": 1,
+"already known": 2,
+"no IT opening in our countries": 3,
+"no board found": 47
+},
+"ind": {
+"companies_in_nl": 129,
+"possible": 26,
+"rows": 13124,
+"yes": 32
 },
 "new": {
 "by_country": {
-"AE": 4,
-"DE": 69,
-"GB": 28,
-"NL": 11,
-"US": 76
+"AE": 2,
+"DE": 13,
+"GB": 11,
+"NL": 9,
+"US": 10
 },
 "by_source": {
-"crawl": 134
+"getro-globalventures": 1,
+"portfolio-pointnine": 1,
+"seed-de": 10,
+"seed-nl": 6,
+"yc": 1
 },
-"total": 134
+"total": 19
 },
 "phases": [
 {
 "phase": "read again",
-"requests": 1553,
-"seconds": 1688
+"requests": 1697,
+"seconds": 1742
 },
 {
 "phase": "hacker news",
 "requests": 7,
-"seconds": 8
+"seconds": 7
 },
 {
 "phase": "y combinator",
-"requests": 246,
-"seconds": 152
+"requests": 102,
+"seconds": 78
 },
 {
 "phase": "getro boards",
 "requests": 397,
-"seconds": 375
+"seconds": 487
+},
+{
+"phase": "portfolio pages",
+"requests": 501,
+"seconds": 458
+},
+{
+"phase": "ind register",
+"requests": 2,
+"seconds": 3
 },
 {
 "phase": "web index",
-"requests": 555,
-"seconds": 775
+"requests": 7,
+"seconds": 73
 }
 ],
+"portfolio": {
+"added": 3,
+"already known": 1,
+"no IT opening in our countries": 6,
+"no board found": 51
+},
 "states": {
-"BLOCKED": 2,
-"EMPTY": 11,
-"GONE": 1,
-"OK": 1910
+"BLOCKED": 3,
+"EMPTY": 12,
+"OK": 1927
 }
 },
 "strikes": {}

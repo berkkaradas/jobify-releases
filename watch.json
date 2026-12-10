@@ -4,6 +4,7 @@
 "companies": [
 {
 "company": "Emirates Group IT",
+"kind": "no_list",
 "url": "https://www.emiratesgroupcareers.com/",
 "size": "large",
 "countries": [
@@ -18,6 +19,7 @@
 },
 {
 "company": "Emirates NBD",
+"kind": "bot_protection",
 "url": "https://www.emiratesnbd.com/en/careers/opportunities-for-tech-digital-and-data-professionals",
 "size": "large",
 "countries": [
@@ -32,6 +34,7 @@
 },
 {
 "company": "Wio Bank",
+"kind": "js_only",
 "url": "https://wio.io/careers",
 "size": "mid",
 "countries": [
@@ -46,6 +49,7 @@
 },
 {
 "company": "NymCard",
+"kind": "linkedin",
 "url": "https://www.nymcard.com/company/careers",
 "size": "startup",
 "countries": [
@@ -60,6 +64,7 @@
 },
 {
 "company": "Huspy",
+"kind": "bot_protection",
 "url": "https://huspy.com/careers",
 "size": "mid",
 "countries": [
@@ -74,6 +79,7 @@
 },
 {
 "company": "flydubai",
+"kind": "robots",
 "url": "https://careers.flydubai.com/",
 "size": "large",
 "countries": [
@@ -88,6 +94,7 @@
 },
 {
 "company": "Beyond ONE",
+"kind": "region_board",
 "url": "https://job-boards.eu.greenhouse.io/beyondone",
 "size": "mid",
 "countries": [
@@ -99,6 +106,224 @@
 "reason": "a Greenhouse board in the EU region, which has no public list Jobify knows",
 "why": "Technical Architect (Fintech) with Java seen in job ads, too senior today",
 "source": "seed-ae"
+},
+{
+"company": "Zalando",
+"url": "https://jobs.zalando.com/en/jobs",
+"size": "large",
+"countries": [
+"DE"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "its job pages have no data a program may read",
+"why": "Many Java and Kotlin roles (Recommendations: Senior Backend Engineer (Java)); English ads",
+"source": "seed-de"
+},
+{
+"company": "CHECK24",
+"url": "https://jobs.check24.de/en",
+"size": "large",
+"countries": [
+"DE"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "its job pages have no data a program may read",
+"why": "Many Java and Spring Boot roles in loans, investment and fintech; German is a plus in English ads",
+"source": "seed-de"
+},
+{
+"company": "OTTO",
+"url": "https://www.otto.de/jobs",
+"size": "large",
+"countries": [
+"DE"
+],
+"fields": [
+"it"
+],
+"kind": "js_only",
+"reason": "its jobs are drawn by the page itself",
+"why": "Kotlin and Spring Boot roles in job ads; Hamburg",
+"source": "seed-de"
+},
+{
+"company": "Klarna",
+"url": "https://klarnagroup.teamtailor.com",
+"size": "large",
+"countries": [
+"DE"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "its Teamtailor job list answered 404",
+"why": "Java, Spring Boot and Kafka backend roles in the Berlin office seen in job ads",
+"source": "seed-de"
+},
+{
+"company": "REWE digital",
+"url": "https://www.rewe-digital.com/en/jobs",
+"size": "large",
+"countries": [
+"DE"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "its job list is a d.vinci site with no public feed",
+"why": "Senior Backend Engineer Kotlin/Spring Boot and Java roles in Cologne; German-language site",
+"source": "seed-de"
+},
+{
+"company": "mobile.de",
+"url": "https://adevinta.com/jobs",
+"size": "large",
+"countries": [
+"DE"
+],
+"fields": [
+"it"
+],
+"kind": "bot_protection",
+"reason": "its site refuses automated reading",
+"why": "Backend / Java Software Engineer roles for mobile.de in Berlin; English ads",
+"source": "seed-de"
+},
+{
+"company": "Picnic",
+"url": "https://jobs.picnic.app/en",
+"size": "mid",
+"countries": [
+"NL"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "its job pages have no data a program may read",
+"why": "Amsterdam: tech-lead-java, software-engineer-java-logistics and more in its sitemap on 9 Dec 2026; no Dutch required",
+"source": "seed-nl"
+},
+{
+"company": "KLM",
+"url": "https://careers.klm.com",
+"size": "large",
+"countries": [
+"NL"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "its job site did not answer automated reading",
+"why": "Medior Java Developer in the API Gateway team seen in job ads; Air France-KLM IT, close to loyalty work (Flying Blue)",
+"source": "seed-nl"
+},
+{
+"company": "Rabobank",
+"url": "https://rabobank.jobs/en",
+"size": "large",
+"countries": [
+"NL"
+],
+"fields": [
+"it"
+],
+"kind": "bot_protection",
+"reason": "its site refuses automated reading",
+"why": "Software Engineer (Java 21+) and Java roles in Utrecht seen in job ads; recognised IND sponsor",
+"source": "seed-nl"
+},
+{
+"company": "Booking.com",
+"url": "https://jobs.booking.com",
+"size": "large",
+"countries": [
+"NL"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "no public job list was found",
+"why": "Software Engineer backend roles asking for Java in Amsterdam seen in job ads; recognised IND sponsor",
+"source": "seed-nl"
+},
+{
+"company": "Albert Heijn",
+"url": "https://werk.ah.nl/en",
+"size": "large",
+"countries": [
+"NL"
+],
+"fields": [
+"it"
+],
+"kind": "bot_protection",
+"reason": "its site refuses automated reading",
+"why": "Backend Developer (Kotlin/Java, microservices, Kafka) in Zaandam seen in job ads",
+"source": "seed-nl"
+},
+{
+"company": "Bitvavo",
+"url": "https://jobs.bitvavo.com",
+"size": "mid",
+"countries": [
+"NL"
+],
+"fields": [
+"it"
+],
+"kind": "bot_protection",
+"reason": "its site refuses automated reading",
+"why": "Senior Software Engineer (Backend) with Kotlin on the JVM and Kafka in Amsterdam seen in job ads",
+"source": "seed-nl"
+},
+{
+"company": "Mollie",
+"url": "https://jobs.mollie.com",
+"size": "mid",
+"countries": [
+"NL"
+],
+"fields": [
+"it"
+],
+"kind": "no_list",
+"reason": "its job site is a custom page with no public list",
+"why": "Application Engineer II and Engineer II Java in Amsterdam seen in job ads; one says relocation support is not offered",
+"source": "seed-nl"
+}
+],
+"left": [
+{
+"company": "Abnormal",
+"url": "https://boards.greenhouse.io/abnormalsecurity",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-10"
+},
+{
+"company": "Ryvn",
+"url": "https://jobs.ashbyhq.com/ryvn",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-10"
+},
+{
+"company": "Lendable",
+"url": "https://jobs.ashbyhq.com/lendable",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-10"
 }
 ]
 }
