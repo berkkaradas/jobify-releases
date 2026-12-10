@@ -1,0 +1,104 @@
+{
+"format": 1,
+"generated": "2026-12-10",
+"companies": [
+{
+"company": "Emirates Group IT",
+"url": "https://www.emiratesgroupcareers.com/",
+"size": "large",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "no public job list that Jobify may read",
+"why": "Senior Software Engineer (Java) and Java Full Stack roles seen in job ads; airline IT, close to loyalty work",
+"source": "seed-ae"
+},
+{
+"company": "Emirates NBD",
+"url": "https://www.emiratesnbd.com/en/careers/opportunities-for-tech-digital-and-data-professionals",
+"size": "large",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "the site answers with a bot-protection page",
+"why": "Java (Spring Boot) and Node.js roles seen in job ads; some are for UAE nationals only",
+"source": "seed-ae"
+},
+{
+"company": "Wio Bank",
+"url": "https://wio.io/careers",
+"size": "mid",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "the jobs are drawn by the page itself, with no public list",
+"why": "Senior Backend Engineer with Java and Spring Boot seen in job ads",
+"source": "seed-ae"
+},
+{
+"company": "NymCard",
+"url": "https://www.nymcard.com/company/careers",
+"size": "startup",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "its career page leads to LinkedIn, which Jobify does not read",
+"why": "Senior Java Engineer seen on the Hub71 job board",
+"source": "seed-ae"
+},
+{
+"company": "Huspy",
+"url": "https://huspy.com/careers",
+"size": "mid",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "the site answers with a bot-protection page",
+"why": "Backend engineer roles with Kotlin and Spring Boot seen in job ads",
+"source": "seed-ae"
+},
+{
+"company": "flydubai",
+"url": "https://careers.flydubai.com/",
+"size": "large",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "its robots.txt forbids automated reading",
+"why": "Airline IT in Dubai; not checked for Java",
+"source": "seed-ae"
+},
+{
+"company": "Beyond ONE",
+"url": "https://job-boards.eu.greenhouse.io/beyondone",
+"size": "mid",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "a Greenhouse board in the EU region, which has no public list Jobify knows",
+"why": "Technical Architect (Fintech) with Java seen in job ads, too senior today",
+"source": "seed-ae"
+}
+]
+}
