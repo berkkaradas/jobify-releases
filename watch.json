@@ -1,6 +1,6 @@
 {
 "format": 1,
-"generated": "2026-12-21",
+"generated": "2026-12-26",
 "companies": [
 {
 "company": "Emirates Group IT",
@@ -15,21 +15,6 @@
 ],
 "reason": "no public job list that Jobify may read",
 "why": "Senior Software Engineer (Java) and Java Full Stack roles seen in job ads; airline IT, close to loyalty work",
-"source": "seed-ae"
-},
-{
-"company": "Emirates NBD",
-"kind": "bot_protection",
-"url": "https://www.emiratesnbd.com/en/careers/opportunities-for-tech-digital-and-data-professionals",
-"size": "large",
-"countries": [
-"AE"
-],
-"fields": [
-"it"
-],
-"reason": "the site answers with a bot-protection page",
-"why": "Java (Spring Boot) and Node.js roles seen in job ads; some are for UAE nationals only",
 "source": "seed-ae"
 },
 {
@@ -105,6 +90,82 @@
 ],
 "reason": "a Greenhouse board in the EU region, which has no public list Jobify knows",
 "why": "Technical Architect (Fintech) with Java seen in job ads, too senior today",
+"source": "seed-ae"
+},
+{
+"company": "Tabby",
+"kind": "no_list",
+"url": "https://tabby.ai/careers",
+"size": "mid",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "no public job list that Jobify may read",
+"why": "Payments company in Dubai; backend (Go) engineer roles seen in job ads",
+"source": "seed-ae"
+},
+{
+"company": "noon",
+"kind": "linkedin",
+"url": "https://www.noon.com/careers/",
+"size": "large",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "its career page leads to LinkedIn, which Jobify does not read",
+"why": "Online retailer in Dubai; backend engineer (Python or Go) seen in a job ad",
+"source": "seed-ae",
+"linkedin": "https://www.linkedin.com/company/nooncom/"
+},
+{
+"company": "ADCB",
+"kind": "bot_protection",
+"url": "https://www.adcb.com/en/about-us/careers/",
+"size": "large",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "the site refuses automated requests",
+"why": "Bank in Abu Dhabi; .NET/Java technical analyst and AI full stack engineer roles seen in job ads",
+"source": "seed-ae"
+},
+{
+"company": "Commercial Bank of Dubai",
+"kind": "bot_protection",
+"url": "https://www.cbd.ae/general/about-us/careers",
+"size": "large",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "the site refuses automated requests",
+"why": "Senior developer (Java, Angular) seen in a job ad, for UAE nationals",
+"source": "seed-ae"
+},
+{
+"company": "Alaan",
+"kind": "region_board",
+"url": "https://www.alaan.com/careers",
+"size": "startup",
+"countries": [
+"AE"
+],
+"fields": [
+"it"
+],
+"reason": "its job board is of a kind Jobify cannot read",
+"why": "Dubai spend-management startup; backend (Node.js) engineer roles seen in job ads",
 "source": "seed-ae"
 },
 {
@@ -210,7 +271,8 @@
 "kind": "no_list",
 "reason": "its job pages have no list a program may read",
 "why": "Edinburgh and London: Senior Software Engineer, Distributed Systems roles ask for strong Java (job ads found by a web search on 10 Dec 2026, some of them older; backend squads on Java and gRPC); English ads",
-"source": "seed-gb"
+"source": "seed-gb",
+"linkedin": "https://www.linkedin.com/company/skyscanner/"
 },
 {
 "company": "Picnic",
@@ -225,7 +287,8 @@
 "kind": "no_list",
 "reason": "its job pages have no data a program may read",
 "why": "Amsterdam: tech-lead-java, software-engineer-java-logistics and more in its sitemap on 9 Dec 2026; no Dutch required",
-"source": "seed-nl"
+"source": "seed-nl",
+"linkedin": "https://www.linkedin.com/company/picnictechnologies/"
 },
 {
 "company": "KLM",
@@ -270,7 +333,8 @@
 "kind": "no_list",
 "reason": "no public job list was found",
 "why": "Software Engineer backend roles asking for Java in Amsterdam seen in job ads; recognised IND sponsor",
-"source": "seed-nl"
+"source": "seed-nl",
+"linkedin": "https://www.linkedin.com/company/booking.com/"
 },
 {
 "company": "Albert Heijn",
@@ -300,7 +364,8 @@
 "kind": "bot_protection",
 "reason": "its site refuses automated reading",
 "why": "Senior Software Engineer (Backend) with Kotlin on the JVM and Kafka in Amsterdam seen in job ads",
-"source": "seed-nl"
+"source": "seed-nl",
+"linkedin": "https://www.linkedin.com/company/bitvavocom/"
 },
 {
 "company": "Mollie",
@@ -315,7 +380,8 @@
 "kind": "no_list",
 "reason": "its job site is a custom page with no public list",
 "why": "Application Engineer II and Engineer II Java in Amsterdam seen in job ads; one says relocation support is not offered",
-"source": "seed-nl"
+"source": "seed-nl",
+"linkedin": "https://www.linkedin.com/company/molliepayments/"
 }
 ],
 "left": [
@@ -339,6 +405,20 @@
 "kind": "gone",
 "why": "gone (Gone) in 2 checks, and no new address found",
 "date": "2026-12-10"
+},
+{
+"company": "Goedemiddag",
+"url": "https://goedemiddag.recruitee.com",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-26"
+},
+{
+"company": "Coldquanta",
+"url": "https://apply.workable.com/coldquanta/",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-26"
 }
 ]
 }
