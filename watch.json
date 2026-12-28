@@ -1,6 +1,6 @@
 {
 "format": 1,
-"generated": "2026-12-26",
+"generated": "2026-12-28",
 "companies": [
 {
 "company": "Emirates Group IT",
@@ -386,6 +386,20 @@
 ],
 "left": [
 {
+"company": "Coldquanta",
+"url": "https://apply.workable.com/coldquanta/",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-26"
+},
+{
+"company": "Goedemiddag",
+"url": "https://goedemiddag.recruitee.com",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-26"
+},
+{
 "company": "Abnormal",
 "url": "https://boards.greenhouse.io/abnormalsecurity",
 "kind": "gone",
@@ -407,18 +421,32 @@
 "date": "2026-12-10"
 },
 {
-"company": "Goedemiddag",
-"url": "https://goedemiddag.recruitee.com",
+"company": "Modash.io",
+"url": "https://apply.workable.com/modash",
 "kind": "gone",
 "why": "gone (Gone) in 2 checks, and no new address found",
-"date": "2026-12-26"
+"date": "2026-12-28"
 },
 {
-"company": "Coldquanta",
-"url": "https://apply.workable.com/coldquanta/",
+"company": "Deepnote",
+"url": "https://jobs.ashbyhq.com/deepnote",
 "kind": "gone",
 "why": "gone (Gone) in 2 checks, and no new address found",
-"date": "2026-12-26"
+"date": "2026-12-28"
+},
+{
+"company": "Commify",
+"url": "https://apply.workable.com/commify/",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-28"
+},
+{
+"company": "Airia",
+"url": "https://boards.greenhouse.io/airia",
+"kind": "gone",
+"why": "gone (Gone) in 2 checks, and no new address found",
+"date": "2026-12-28"
 }
 ]
 }
